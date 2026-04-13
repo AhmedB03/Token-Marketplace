@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(psql --version)",
+      "Bash(pg_config --version)",
+      "Bash(sc query:*)",
+      "Bash(psql -U postgres -c \"SELECT version\\(\\);\")",
+      "Read(//c/Program Files/PostgreSQL//**)",
+      "Read(//c/Program Files/PostgreSQL/**)",
+      "Bash(\"/c/Program Files/PostgreSQL/18/bin/psql.exe\" -U postgres -c \"\\\\l\")",
+      "Bash(npm uninstall:*)",
+      "Bash(npm install:*)",
+      "Bash(curl -s http://localhost:3000/api/auth/providers)",
+      "Bash(mkdir -p \"C:/Users/Jeffb/AppData/Local/Temp/tokenflow-next\")",
+      "Bash(cmd /c mklink /J \"C:\\\\Users\\\\Jeffb\\\\OneDrive\\\\Documents\\\\GitHub\\\\Token-Marketplace\\\\.next\" \"C:\\\\Users\\\\Jeffb\\\\AppData\\\\Local\\\\Temp\\\\tokenflow-next\")",
+      "Bash(cmd /c \"mklink /J C:\\\\Users\\\\Jeffb\\\\OneDrive\\\\Documents\\\\GitHub\\\\Token-Marketplace\\\\.next C:\\\\Users\\\\Jeffb\\\\AppData\\\\Local\\\\Temp\\\\tokenflow-next\")",
+      "Bash(cmd /c \"dir C:\\\\Users\\\\Jeffb\\\\OneDrive\\\\Documents\\\\GitHub\\\\Token-Marketplace\\\\.next\")",
+      "Bash(powershell -Command \"New-Item -ItemType Junction -Path 'C:\\\\Users\\\\Jeffb\\\\OneDrive\\\\Documents\\\\GitHub\\\\Token-Marketplace\\\\.next' -Target 'C:\\\\Users\\\\Jeffb\\\\AppData\\\\Local\\\\Temp\\\\tokenflow-next'\")"
+    ]
+  }
+}
